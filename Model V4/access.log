@@ -1,0 +1,26 @@
+2025-09-10 09:01:12,127 [INFO] Connecting to the Nats server
+2025-09-10 09:01:12,132 [INFO] Is Connection established to nats server using URL: ['nats://srv-svkmmastermum.svkmgrp.com:4743'] for Job: '42064.srv-svkmmastermum': True
+2025-09-10 09:01:16,166 [INFO] Requested operation: file-read
+2025-09-10 09:01:16,167 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:20,054 [INFO] Requested operation: file-list
+2025-09-10 09:01:20,056 [INFO] Replied back for operation: file-list
+2025-09-10 09:01:20,075 [INFO] Requested operation: file-read
+2025-09-10 09:01:20,076 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:20,193 [INFO] Requested operation: file-list
+2025-09-10 09:01:20,195 [INFO] Replied back for operation: file-list
+2025-09-10 09:01:21,086 [INFO] Requested operation: file-read
+2025-09-10 09:01:21,086 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:22,094 [INFO] Requested operation: file-read
+2025-09-10 09:01:22,095 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:23,092 [INFO] Requested operation: file-read
+2025-09-10 09:01:23,093 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:24,112 [INFO] Requested operation: file-read
+2025-09-10 09:01:24,113 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:25,047 [INFO] Requested operation: file-list
+2025-09-10 09:01:25,048 [INFO] Replied back for operation: file-list
+2025-09-10 09:01:25,084 [INFO] Requested operation: file-read
+2025-09-10 09:01:25,084 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:26,083 [INFO] Requested operation: file-read
+2025-09-10 09:01:26,084 [INFO] Replied back for operation: file-read
+2025-09-10 09:01:26,993 [INFO] Requested operation: custom-action
+2025-09-10 09:01:27,016 [INFO] Replied back for operation: custom-action
